@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108"
+    android:tint="#FFFFFF">
+    <!-- Fork and plate icon representing EzRecipe -->
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M54,22 C44,22 36,30 36,40 C36,48 41,55 48,58 L48,86 L60,86 L60,58 C67,55 72,48 72,40 C72,30 64,22 54,22z M54,50 C47.4,50 42,44.6 42,38 C42,31.4 47.4,26 54,26 C60.6,26 66,31.4 66,38 C66,44.6 60.6,50 54,50z" />
+</vector>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- For camera capture photos stored in app's cache dir -->
+    <cache-path
+        name="camera_photos"
+        path="camera/" />
+    <!-- For photos stored in external files dir -->
+    <external-files-path
+        name="external_photos"
+        path="Pictures/" />
+</paths>
